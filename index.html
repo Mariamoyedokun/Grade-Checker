@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GRADE CHECKER</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="portal-bg"></div>
+    
+    <!-- PAGE 1: INPUT DASHBOARD -->
+    <main class="portal-container" id="inputPage">
+        <header class="portal-header">
+            <div class="avatar-circle">?</div>
+            <h1>Academic Portal</h1>
+            <p>Welcome back, Student</p>
+        </header>
+
+        <div class="portal-card">
+            <div class="input-group">
+                <input type="name" placeholder="Enter Full Name" id="studentName" required>
+            </div>
+            <div class="input-group">
+                <input type="number" placeholder="Enter CGPA (0.00 - 5.00)" id="gradeScore" step="0.01" required>
+            </div>
+            <button class="check-btn" onclick="checkGrade()">Check Status</button>
+        </div>
+    </main>
+
+    <!-- PAGE 2: RESULT SUMMARY (Hidden by default) -->
+    <main class="portal-container" id="resultPage" style="display: none;">
+        <header class="portal-header">
+            <div class="avatar-circle" id="resultAvatar">?</div>
+            <h1>Performance Summary</h1>
+            <p>Academic Year 2025/2026</p>
+        </header>
+
+        <div class="portal-card">
+            <div id="result"></div>
+
+            <div class="button-group">
+                <button class="check-btn btn-print" onclick="window.print()">Print Transcript</button>
+                <button class="check-btn btn-secondary" onclick="goBack()">Back to Dashboard</button>
+            </div>
+        </div>
+    </main>
+</body>
+<script src="script.js"></script>
+</html>
